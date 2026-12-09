@@ -1,14 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="278" viewBox="0 0 1200 278" role="img" aria-labelledby="title desc">
   <title id="title">Coding milestones</title>
-  <desc id="desc">250 plus data structures and algorithms problems solved on LeetCode using Python, and a 220 plus day GitHub contribution streak milestone.</desc>
-  <rect x="1" y="1" width="582" height="208" rx="13" fill="#0F2029" stroke="#28634A" stroke-width="2"/>
-  <rect x="617" y="1" width="582" height="208" rx="13" fill="#0F2029" stroke="#28634A" stroke-width="2"/>
+  <desc id="desc">250 plus data structures and algorithms problems solved on LeetCode using Python, a 220 plus day GitHub contribution streak milestone, and participation in GHR Hack 2.0 and Adobe India Hackathon.</desc>
+  <rect x="1" y="1" width="582" height="194" rx="12" fill="#0F2029" stroke="#28483E" stroke-width="2"/>
+  <rect x="617" y="1" width="582" height="194" rx="12" fill="#0F2029" stroke="#28483E" stroke-width="2"/>
+  <rect x="1" y="207" width="1198" height="70" rx="12" fill="#0B141F" stroke="#28483E" stroke-width="2"/>
   <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
-    <text x="292" y="100" fill="#3DDC84" font-size="64" font-weight="700">250+</text>
-    <text x="292" y="145" fill="#F8FAFC" font-size="27">DSA problems solved</text>
-    <text x="292" y="177" fill="#94A3B8" font-size="21">LeetCode · Python</text>
-    <text x="908" y="100" fill="#3DDC84" font-size="64" font-weight="700">220+</text>
-    <text x="908" y="145" fill="#F8FAFC" font-size="27">Day streak milestone</text>
-    <text x="908" y="177" fill="#94A3B8" font-size="21">GitHub contributions</text>
+    <text x="292" y="88" fill="#3DDC84" font-size="61" font-weight="700">250+</text>
+    <text x="292" y="132" fill="#F8FAFC" font-size="26">DSA problems solved</text>
+    <text x="292" y="164" fill="#94A3B8" font-size="20">LeetCode · Python</text>
+    <text x="908" y="88" fill="#3DDC84" font-size="61" font-weight="700">220+</text>
+    <text x="908" y="132" fill="#F8FAFC" font-size="26">Day streak milestone</text>
+    <text x="908" y="164" fill="#94A3B8" font-size="20">GitHub contributions</text>
   </g>
+  <g fill="none" stroke="#3DDC84" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="43" cy="238" r="9"/><path d="M37 245v15l6-4 6 4v-15"/>
+  </g>
+  <text x="67" y="239" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700">Hackathon participation</text>
+  <text x="67" y="263" fill="#94A3B8" font-family="Arial, Helvetica, sans-serif" font-size="19">GHR Hack 2.0 · Adobe India Hackathon</text>
 </svg>

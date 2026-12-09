@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-labelledby="title desc">
+  <title id="title">Development focus areas</title>
+  <desc id="desc">Android development with Kotlin and Compose; software architecture with MVVM and Repository Pattern; offline-first applications with Room and Firebase; Python and problem solving with DSA.</desc>
+  <g fill="#0B141F" stroke="#28483E" stroke-width="2">
+    <rect x="1" y="1" width="589" height="88" rx="12"/>
+    <rect x="610" y="1" width="589" height="88" rx="12"/>
+    <rect x="1" y="101" width="589" height="88" rx="12"/>
+    <rect x="610" y="101" width="589" height="88" rx="12"/>
+  </g>
+  <g fill="none" stroke="#3DDC84" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="24" y="20" width="24" height="42" rx="4"/><path d="M33 55h6"/>
+    <path d="M633 29h36M633 38h36M633 47h36M640 56h22"/>
+    <ellipse cx="36" cy="130" rx="17" ry="6"/><path d="M19 130v22c0 9 34 9 34 0v-22M19 141c0 8 34 8 34 0"/>
+    <path d="M645 131l-12 13 12 13M661 131l12 13-12 13M655 128l-7 32"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="73" y="38" fill="#F8FAFC" font-size="27" font-weight="700">Android Development</text>
+    <text x="73" y="70" fill="#94A3B8" font-size="21">Kotlin &amp; Compose</text>
+    <text x="685" y="38" fill="#F8FAFC" font-size="27" font-weight="700">Software Architecture</text>
+    <text x="685" y="70" fill="#94A3B8" font-size="21">MVVM &amp; Repository Pattern</text>
+    <text x="73" y="139" fill="#F8FAFC" font-size="27" font-weight="700">Offline-first Applications</text>
+    <text x="73" y="171" fill="#94A3B8" font-size="21">Room &amp; Firebase sync</text>
+    <text x="685" y="139" fill="#F8FAFC" font-size="27" font-weight="700">Python &amp; Problem Solving</text>
+    <text x="685" y="171" fill="#94A3B8" font-size="21">Python &amp; DSA</text>
+  </g>
+</svg>

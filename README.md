@@ -15,16 +15,7 @@
 
 I'm an **Android Developer** and B.Tech Computer Science & Engineering (AI & ML) student building native Android applications with Kotlin, Jetpack Compose, XML and MVVM architecture. My interests include offline-first apps, Firebase integration, REST APIs and Python development.
 
-<table width="100%">
-  <tr>
-    <td width="50%"><strong>📱 Native Android Development</strong><br>Reliable mobile experiences with Kotlin and Compose</td>
-    <td width="50%"><strong>▤ Software Architecture</strong><br>MVVM and repository-based data management</td>
-  </tr>
-  <tr>
-    <td><strong>◈ Offline-first Applications</strong><br>Local data with Room and Firebase sync</td>
-    <td><strong>⌘ Python &amp; Problem Solving</strong><br>Backend development and DSA practice</td>
-  </tr>
-</table>
+<img src="assets/focus-areas.svg" width="100%" alt="Focus areas: Android development with Kotlin and Compose; software architecture with MVVM and repositories; offline-first applications with Room and Firebase; Python and DSA problem solving.">
 
 ## Featured Projects
 
@@ -40,6 +31,7 @@ I'm an **Android Developer** and B.Tech Computer Science & Engineering (AI & ML)
       <img src="https://img.shields.io/badge/Gemini%20AI-163C2A?style=flat-square&amp;logo=googlegemini&amp;logoColor=3DDC84" alt="Gemini AI">
     </p>
     <p><strong>Key highlights</strong><br>Offline-first repository architecture · AI-assisted expense extraction · Budget management · CSV/PDF export</p>
+    <hr>
     <p><a href="https://github.com/Hitesh-1501/AIExpenseTracker"><strong>View repository ↗</strong></a></p>
   </td></tr>
 </table>
@@ -56,6 +48,7 @@ I'm an **Android Developer** and B.Tech Computer Science & Engineering (AI & ML)
       <img src="https://img.shields.io/badge/CI%2FCD-163C2A?style=flat-square&amp;logo=githubactions&amp;logoColor=3DDC84" alt="CI/CD">
     </p>
     <p><strong>Key highlights</strong><br>Product variants · Order management · Offline cart · Regression testing</p>
+    <hr>
     <p><a href="https://github.com/Hitesh-1501/Trennex-App"><strong>View repository ↗</strong></a></p>
   </td></tr>
 </table>
@@ -71,8 +64,9 @@ I'm an **Android Developer** and B.Tech Computer Science & Engineering (AI & ML)
       <img src="https://img.shields.io/badge/Pytest-163C2A?style=flat-square&amp;logo=pytest&amp;logoColor=3DDC84" alt="Pytest">
     </p>
     <p><strong>Key highlights</strong><br>Backend development · Validation workflows · Team collaboration</p>
-    <p><small>Platform technologies include FastAPI, PostgreSQL, Redis and LangGraph; these are not listed as personal core skills.</small></p>
-    <p><a href="https://github.com/Hitesh-1501/DevPilot"><strong>View repository ↗</strong></a> · Private / access required</p>
+    <p><small>Platform technologies: FastAPI · PostgreSQL · Redis · LangGraph</small></p>
+    <hr>
+    <p><a href="https://github.com/Hitesh-1501/DevPilot"><strong>View repository ↗</strong></a></p>
   </td></tr>
 </table>
 
@@ -80,64 +74,64 @@ I'm an **Android Developer** and B.Tech Computer Science & Engineering (AI & ML)
 
 **Programming Languages**
 
-![Kotlin](https://img.shields.io/badge/Kotlin-163C2A?style=for-the-badge&logo=kotlin&logoColor=3DDC84)
-![Python](https://img.shields.io/badge/Python-163C2A?style=for-the-badge&logo=python&logoColor=3DDC84)
+![Kotlin](https://img.shields.io/badge/Kotlin-163C2A?style=flat-square&logo=kotlin&logoColor=3DDC84)
+![Python](https://img.shields.io/badge/Python-163C2A?style=flat-square&logo=python&logoColor=3DDC84)
 
 **Android Development**
 
-![Android SDK](https://img.shields.io/badge/Android%20SDK-163C2A?style=for-the-badge&logo=android&logoColor=3DDC84)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-163C2A?style=for-the-badge&logo=jetpackcompose&logoColor=3DDC84)
-![XML](https://img.shields.io/badge/XML-163C2A?style=for-the-badge&logoColor=3DDC84)
-![Material 3](https://img.shields.io/badge/Material%203-163C2A?style=for-the-badge&logo=materialdesign&logoColor=3DDC84)
-![Navigation Compose](https://img.shields.io/badge/Navigation%20Compose-163C2A?style=for-the-badge&logo=jetpackcompose&logoColor=3DDC84)
+![Android SDK](https://img.shields.io/badge/Android%20SDK-163C2A?style=flat-square&logo=android&logoColor=3DDC84)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-163C2A?style=flat-square&logo=jetpackcompose&logoColor=3DDC84)
+![XML](https://img.shields.io/badge/XML-163C2A?style=flat-square&logoColor=3DDC84)
+![Material 3](https://img.shields.io/badge/Material%203-163C2A?style=flat-square&logo=materialdesign&logoColor=3DDC84)
+![Navigation Compose](https://img.shields.io/badge/Navigation%20Compose-163C2A?style=flat-square&logo=jetpackcompose&logoColor=3DDC84)
 
 **Architecture & Asynchronous Programming**
 
-![MVVM](https://img.shields.io/badge/MVVM-163C2A?style=for-the-badge&logoColor=3DDC84)
-![Repository Pattern](https://img.shields.io/badge/Repository%20Pattern-163C2A?style=for-the-badge&logoColor=3DDC84)
-![Coroutines](https://img.shields.io/badge/Coroutines-163C2A?style=for-the-badge&logo=kotlin&logoColor=3DDC84)
-![StateFlow](https://img.shields.io/badge/StateFlow-163C2A?style=for-the-badge&logo=kotlin&logoColor=3DDC84)
-![SharedFlow](https://img.shields.io/badge/SharedFlow-163C2A?style=for-the-badge&logo=kotlin&logoColor=3DDC84)
+![MVVM](https://img.shields.io/badge/MVVM-163C2A?style=flat-square&logoColor=3DDC84)
+![Repository Pattern](https://img.shields.io/badge/Repository%20Pattern-163C2A?style=flat-square&logoColor=3DDC84)
+![Coroutines](https://img.shields.io/badge/Coroutines-163C2A?style=flat-square&logo=kotlin&logoColor=3DDC84)
+![StateFlow](https://img.shields.io/badge/StateFlow-163C2A?style=flat-square&logo=kotlin&logoColor=3DDC84)
+![SharedFlow](https://img.shields.io/badge/SharedFlow-163C2A?style=flat-square&logo=kotlin&logoColor=3DDC84)
 
 **Local Data & Background Tasks**
 
-![Room](https://img.shields.io/badge/Room-163C2A?style=for-the-badge&logo=sqlite&logoColor=3DDC84)
-![DataStore](https://img.shields.io/badge/DataStore-163C2A?style=for-the-badge&logoColor=3DDC84)
-![WorkManager](https://img.shields.io/badge/WorkManager-163C2A?style=for-the-badge&logoColor=3DDC84)
+![Room](https://img.shields.io/badge/Room-163C2A?style=flat-square&logo=sqlite&logoColor=3DDC84)
+![DataStore](https://img.shields.io/badge/DataStore-163C2A?style=flat-square&logoColor=3DDC84)
+![WorkManager](https://img.shields.io/badge/WorkManager-163C2A?style=flat-square&logoColor=3DDC84)
 
 **Cloud & Networking**
 
-![Firebase](https://img.shields.io/badge/Firebase-163C2A?style=for-the-badge&logo=firebase&logoColor=3DDC84)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-163C2A?style=for-the-badge&logoColor=3DDC84)
-![Retrofit](https://img.shields.io/badge/Retrofit-163C2A?style=for-the-badge&logoColor=3DDC84)
+![Firebase](https://img.shields.io/badge/Firebase-163C2A?style=flat-square&logo=firebase&logoColor=3DDC84)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-163C2A?style=flat-square&logoColor=3DDC84)
+![Retrofit](https://img.shields.io/badge/Retrofit-163C2A?style=flat-square&logoColor=3DDC84)
 
 **Testing & Developer Tools**
 
-![JUnit](https://img.shields.io/badge/JUnit-163C2A?style=for-the-badge&logo=junit5&logoColor=3DDC84)
-![Pytest](https://img.shields.io/badge/Pytest-163C2A?style=for-the-badge&logo=pytest&logoColor=3DDC84)
-![Git](https://img.shields.io/badge/Git-163C2A?style=for-the-badge&logo=git&logoColor=3DDC84)
-![GitHub](https://img.shields.io/badge/GitHub-163C2A?style=for-the-badge&logo=github&logoColor=3DDC84)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-163C2A?style=for-the-badge&logo=githubactions&logoColor=3DDC84)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-163C2A?style=for-the-badge&logo=androidstudio&logoColor=3DDC84)
-![Figma](https://img.shields.io/badge/Figma-163C2A?style=for-the-badge&logo=figma&logoColor=3DDC84)
+![JUnit](https://img.shields.io/badge/JUnit-163C2A?style=flat-square&logo=junit5&logoColor=3DDC84)
+![Pytest](https://img.shields.io/badge/Pytest-163C2A?style=flat-square&logo=pytest&logoColor=3DDC84)
+![Git](https://img.shields.io/badge/Git-163C2A?style=flat-square&logo=git&logoColor=3DDC84)
+![GitHub](https://img.shields.io/badge/GitHub-163C2A?style=flat-square&logo=github&logoColor=3DDC84)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-163C2A?style=flat-square&logo=githubactions&logoColor=3DDC84)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-163C2A?style=flat-square&logo=androidstudio&logoColor=3DDC84)
+![Figma](https://img.shields.io/badge/Figma-163C2A?style=flat-square&logo=figma&logoColor=3DDC84)
 
 ## Achievements
 
 <div align="center">
-<img src="assets/achievements.svg" width="100%" alt="250 plus DSA problems solved on LeetCode using Python and a 220 plus day GitHub contribution streak milestone.">
+<img src="assets/achievements.svg" width="100%" alt="250 plus DSA problems solved on LeetCode using Python; a 220 plus day GitHub contribution streak milestone; participation in GHR Hack 2.0 and Adobe India Hackathon.">
 </div>
 
-<table width="100%">
-  <tr><td><strong>Hackathon participation</strong><br>GHR Hack 2.0 · Adobe India Hackathon</td></tr>
-</table>
+## GitHub Statistics
 
-## GitHub Activity
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Hitesh-1501&amp;theme=dark&amp;hide_border=true&amp;background=080F1E&amp;ring=3DDC84&amp;fire=3DDC84&amp;currStreakLabel=3DDC84&amp;sideNums=F8FAFC&amp;currStreakNum=F8FAFC&amp;sideLabels=94A3B8&amp;dates=94A3B8" width="80%" alt="Live GitHub statistics showing total contributions, current streak and longest streak for Hitesh-1501">
+</p>
 
-<div align="center">
-<a href="https://github.com/Hitesh-1501"><img src="assets/github-activity.svg" width="100%" alt="Historical 220 plus day GitHub contribution streak milestone. Open GitHub for live contribution activity."></a>
-</div>
+<p align="center">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Hitesh-1501&amp;bg_color=080F1E&amp;color=94A3B8&amp;line=3DDC84&amp;point=F8FAFC&amp;area=true&amp;hide_border=true" width="100%" alt="Live contribution activity graph for Hitesh-1501">
+</p>
 
-<p align="center"><a href="https://github.com/Hitesh-1501">View live contributions on GitHub ↗</a></p>
+<p align="center"><a href="https://github.com/Hitesh-1501">View the native GitHub contribution calendar ↗</a></p>
 
 <div align="center">
 <img src="assets/profile-footer.svg" width="100%" alt="Let's build something meaningful. Learning continuously. Building consistently.">
