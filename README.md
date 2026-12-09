@@ -32,7 +32,7 @@ I'm an **Android Developer** and B.Tech Computer Science & Engineering (AI & ML)
     </p>
     <p><strong>Key highlights</strong><br>Offline-first repository architecture · AI-assisted expense extraction · Budget management · CSV/PDF export</p>
     <hr>
-    <p><a href="https://github.com/Hitesh-1501/AIExpenseTracker"><strong>View repository ↗</strong></a></p>
+    <a href="https://github.com/Hitesh-1501/AIExpenseTracker"><strong>View repository ↗</strong></a>
   </td></tr>
 </table>
 
@@ -49,7 +49,7 @@ I'm an **Android Developer** and B.Tech Computer Science & Engineering (AI & ML)
     </p>
     <p><strong>Key highlights</strong><br>Product variants · Order management · Offline cart · Regression testing</p>
     <hr>
-    <p><a href="https://github.com/Hitesh-1501/Trennex-App"><strong>View repository ↗</strong></a></p>
+    <a href="https://github.com/Hitesh-1501/Trennex-App"><strong>View repository ↗</strong></a>
   </td></tr>
 </table>
 
@@ -66,7 +66,7 @@ I'm an **Android Developer** and B.Tech Computer Science & Engineering (AI & ML)
     <p><strong>Key highlights</strong><br>Backend development · Validation workflows · Team collaboration</p>
     <p><small>Platform technologies: FastAPI · PostgreSQL · Redis · LangGraph</small></p>
     <hr>
-    <p><a href="https://github.com/Hitesh-1501/DevPilot"><strong>View repository ↗</strong></a></p>
+    <a href="https://github.com/Hitesh-1501/DevPilot"><strong>View repository ↗</strong></a>
   </td></tr>
 </table>
 
@@ -124,11 +124,11 @@ I'm an **Android Developer** and B.Tech Computer Science & Engineering (AI & ML)
 ## GitHub Statistics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Hitesh-1501&amp;theme=dark&amp;hide_border=true&amp;background=080F1E&amp;ring=3DDC84&amp;fire=3DDC84&amp;currStreakLabel=3DDC84&amp;sideNums=F8FAFC&amp;currStreakNum=F8FAFC&amp;sideLabels=94A3B8&amp;dates=94A3B8" width="80%" alt="Live GitHub statistics showing total contributions, current streak and longest streak for Hitesh-1501">
+  <img src="https://streak-stats.demolab.com/?user=Hitesh-1501&amp;theme=dark&amp;hide_border=true&amp;background=080F1E&amp;ring=3DDC84&amp;fire=3DDC84&amp;currStreakLabel=3DDC84&amp;sideNums=F8FAFC&amp;currStreakNum=F8FAFC&amp;sideLabels=94A3B8&amp;dates=94A3B8" width="100%" alt="Live GitHub statistics showing total contributions, current streak and longest streak for Hitesh-1501">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Hitesh-1501&amp;bg_color=080F1E&amp;color=94A3B8&amp;line=3DDC84&amp;point=F8FAFC&amp;area=true&amp;hide_border=true" width="100%" alt="Live contribution activity graph for Hitesh-1501">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Hitesh-1501&amp;bg_color=080F1E&amp;color=94A3B8&amp;line=3DDC84&amp;point=F8FAFC&amp;area=true&amp;hide_border=true&amp;custom_title=Contribution%20Activity%20%E2%80%94%20Last%2031%20Days" width="100%" alt="Live contribution activity graph titled Contribution Activity — Last 31 Days for Hitesh-1501">
 </p>
 
 <p align="center"><a href="https://github.com/Hitesh-1501">View the native GitHub contribution calendar ↗</a></p>
