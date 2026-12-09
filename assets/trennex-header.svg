@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="title desc">
+  <title id="title">Trennex</title>
+  <desc id="desc">Full-stack e-commerce platform in development</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#142C38"/><stop offset="1" stop-color="#1A3A43"/></linearGradient></defs>
+  <rect width="1200" height="150" rx="12" fill="url(#bg)"/>
+  <rect x="26" y="26" width="98" height="98" rx="18" fill="#163C2A"/>
+  <g fill="none" stroke="#3DDC84" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M46 49h11l9 39h36l9-28H61"/>
+    <circle cx="72" cy="101" r="3" fill="#3DDC84"/>
+    <circle cx="96" cy="101" r="3" fill="#3DDC84"/>
+  </g>
+  <text x="150" y="72" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700">Trennex</text>
+  <text x="150" y="108" fill="#3DDC84" font-family="Arial, Helvetica, sans-serif" font-size="21" letter-spacing="1">E-COMMERCE PLATFORM · IN DEVELOPMENT</text>
+  <path d="M1060 0v150M1100 0v150M1140 0v150" stroke="#3DDC84" stroke-opacity=".08"/>
+</svg>

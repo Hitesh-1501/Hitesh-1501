@@ -1,75 +1,144 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="Hitesh Badgujar — Android Developer. Kotlin, Jetpack Compose, Firebase, and Python. Building reliable, user-focused mobile applications." width="100%">
+<img src="assets/profile-banner.svg" width="100%" alt="Hitesh Badgujar, Android Developer. Kotlin, Jetpack Compose, Firebase and Python. Building reliable, user-focused mobile applications.">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-163C2A?style=for-the-badge&logo=googlechrome&logoColor=3DDC84)](https://hitesh-1501.github.io/my-portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-163C2A?style=for-the-badge&logo=linkedin&logoColor=3DDC84)](https://www.linkedin.com/in/hitesh1501/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-163C2A?style=for-the-badge&logo=leetcode&logoColor=3DDC84)](https://leetcode.com/u/hitesh_b1501/)
 [![Email](https://img.shields.io/badge/Email-163C2A?style=for-the-badge&logo=gmail&logoColor=3DDC84)](mailto:badgujarhitesh1501@gmail.com)
 
+<img src="assets/internship-availability.svg" width="100%" alt="Open to Android Development, Kotlin Development, Python Development and Software Engineering internships.">
+
 </div>
 
 ## About Me
 
-I'm an Android Developer and B.Tech Computer Science & Engineering (AI & ML) student with hands-on experience building native Android applications using Kotlin, Jetpack Compose, XML, and MVVM architecture.
+I'm an **Android Developer** and B.Tech Computer Science & Engineering (AI & ML) student building native Android applications with Kotlin, Jetpack Compose, XML and MVVM architecture. My interests include offline-first apps, Firebase integration, REST APIs and Python development.
 
-My technical interests include offline-first applications, Firebase integration, REST APIs, and Python development. I enjoy building reliable software, solving problems, and continuously improving my engineering skills.
-
-I'm open to **Android Development, Kotlin Development, Python Development, and Software Engineering internships**.
+<table width="100%">
+  <tr>
+    <td width="50%"><strong>📱 Native Android Development</strong><br>Reliable mobile experiences with Kotlin and Compose</td>
+    <td width="50%"><strong>▤ Software Architecture</strong><br>MVVM and repository-based data management</td>
+  </tr>
+  <tr>
+    <td><strong>◈ Offline-first Applications</strong><br>Local data with Room and Firebase sync</td>
+    <td><strong>⌘ Python &amp; Problem Solving</strong><br>Backend development and DSA practice</td>
+  </tr>
+</table>
 
 ## Featured Projects
 
-### AI Expense Tracker
+<table width="100%">
+  <tr><td>
+    <img src="assets/expense-tracker-header.svg" width="100%" alt="AI Expense Tracker — flagship Android project">
+    <p>An offline-first personal finance app with AI-assisted receipt extraction, expense tracking, budgets, spending analytics, recurring reminders, Firebase synchronization and CSV/PDF export.</p>
+    <p>
+      <img src="https://img.shields.io/badge/Kotlin-163C2A?style=flat-square&amp;logo=kotlin&amp;logoColor=3DDC84" alt="Kotlin">
+      <img src="https://img.shields.io/badge/Compose-163C2A?style=flat-square&amp;logo=jetpackcompose&amp;logoColor=3DDC84" alt="Jetpack Compose">
+      <img src="https://img.shields.io/badge/Room-163C2A?style=flat-square&amp;logo=sqlite&amp;logoColor=3DDC84" alt="Room">
+      <img src="https://img.shields.io/badge/Firebase-163C2A?style=flat-square&amp;logo=firebase&amp;logoColor=3DDC84" alt="Firebase">
+      <img src="https://img.shields.io/badge/Gemini%20AI-163C2A?style=flat-square&amp;logo=googlegemini&amp;logoColor=3DDC84" alt="Gemini AI">
+    </p>
+    <p><strong>Key highlights</strong><br>Offline-first repository architecture · AI-assisted expense extraction · Budget management · CSV/PDF export</p>
+    <p><a href="https://github.com/Hitesh-1501/AIExpenseTracker"><strong>View repository ↗</strong></a></p>
+  </td></tr>
+</table>
 
-An offline-first Android personal finance application for expense tracking, budgets, spending analytics, recurring reminders, Firebase synchronization, and CSV/PDF report export. I built repository-based data management around local storage and cloud sync, with AI-assisted receipt and expense extraction.
+<table width="100%">
+  <tr><td>
+    <img src="assets/trennex-header.svg" width="100%" alt="Trennex — e-commerce platform in development">
+    <p>A full-stack e-commerce platform with an Android storefront and web administration panel. I contributed to storefront features, Firebase integration and CI/CD workflows.</p>
+    <p>
+      <img src="https://img.shields.io/badge/Kotlin-163C2A?style=flat-square&amp;logo=kotlin&amp;logoColor=3DDC84" alt="Kotlin">
+      <img src="https://img.shields.io/badge/XML-163C2A?style=flat-square&amp;logoColor=3DDC84" alt="XML">
+      <img src="https://img.shields.io/badge/MVVM-163C2A?style=flat-square&amp;logoColor=3DDC84" alt="MVVM">
+      <img src="https://img.shields.io/badge/Firebase-163C2A?style=flat-square&amp;logo=firebase&amp;logoColor=3DDC84" alt="Firebase">
+      <img src="https://img.shields.io/badge/CI%2FCD-163C2A?style=flat-square&amp;logo=githubactions&amp;logoColor=3DDC84" alt="CI/CD">
+    </p>
+    <p><strong>Key highlights</strong><br>Product variants · Order management · Offline cart · Regression testing</p>
+    <p><a href="https://github.com/Hitesh-1501/Trennex-App"><strong>View repository ↗</strong></a></p>
+  </td></tr>
+</table>
 
-**Technologies:** Kotlin · Jetpack Compose · MVVM · Room · DataStore · WorkManager · Firebase · Gemini AI
-
-**Repository:** [AIExpenseTracker](https://github.com/Hitesh-1501/AIExpenseTracker)
-
-### Trennex · In development
-
-A full-stack e-commerce platform with an Android storefront and web administration panel. My contributions include storefront functionality, product variants, order management, an offline cart, bug fixes, regression testing, Firebase integration, and CI/CD workflows.
-
-**Technologies:** Kotlin · XML · MVVM · Room · Firebase · GitHub Actions
-
-**Repository:** [Trennex-App](https://github.com/Hitesh-1501/Trennex-App)
-
-### DevPilot · Final-year team project
-
-An AI-assisted software engineering platform centered on versioned execution plans, reviewable code proposals, and human approval. As a **Python Backend Developer**, I contributed to the backend, GitHub OAuth integration, API testing, and validation workflows.
-
-**Platform technologies:** Python · FastAPI · PostgreSQL · Redis · LangGraph
-
-**Repository:** Private
+<table width="100%">
+  <tr><td>
+    <img src="assets/devpilot-header.svg" width="100%" alt="DevPilot — final-year team project; Python backend developer">
+    <p>An AI-assisted software engineering platform built around versioned execution plans, reviewable code proposals and human approval. My role covers Python backend development, GitHub OAuth integration, API testing and validation workflows.</p>
+    <p>
+      <img src="https://img.shields.io/badge/Python-163C2A?style=flat-square&amp;logo=python&amp;logoColor=3DDC84" alt="Python">
+      <img src="https://img.shields.io/badge/GitHub%20OAuth-163C2A?style=flat-square&amp;logo=github&amp;logoColor=3DDC84" alt="GitHub OAuth">
+      <img src="https://img.shields.io/badge/API%20Testing-163C2A?style=flat-square&amp;logoColor=3DDC84" alt="API testing">
+      <img src="https://img.shields.io/badge/Pytest-163C2A?style=flat-square&amp;logo=pytest&amp;logoColor=3DDC84" alt="Pytest">
+    </p>
+    <p><strong>Key highlights</strong><br>Backend development · Validation workflows · Team collaboration</p>
+    <p><small>Platform technologies include FastAPI, PostgreSQL, Redis and LangGraph; these are not listed as personal core skills.</small></p>
+    <p><a href="https://github.com/Hitesh-1501/DevPilot"><strong>View repository ↗</strong></a> · Private / access required</p>
+  </td></tr>
+</table>
 
 ## Technical Skills
 
-**Primary:** ![Kotlin](https://img.shields.io/badge/Kotlin-163C2A?style=flat-square&logo=kotlin&logoColor=3DDC84) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-163C2A?style=flat-square&logo=jetpackcompose&logoColor=3DDC84) ![Firebase](https://img.shields.io/badge/Firebase-163C2A?style=flat-square&logo=firebase&logoColor=3DDC84) ![Python](https://img.shields.io/badge/Python-163C2A?style=flat-square&logo=python&logoColor=3DDC84)
+**Programming Languages**
 
-| Area | Technologies |
-| --- | --- |
-| Android development | Android SDK, Jetpack Compose, XML, Material 3, Navigation Compose |
-| Architecture | MVVM, Repository Pattern |
-| Asynchronous programming | Coroutines, StateFlow, SharedFlow |
-| Local data & background tasks | Room, DataStore, WorkManager |
-| Cloud & networking | Firebase, REST APIs, Retrofit |
-| Testing & quality | JUnit, Pytest, debugging |
-| Version control & CI/CD | Git, GitHub, GitHub Actions |
-| Development tools | Android Studio, Figma |
+![Kotlin](https://img.shields.io/badge/Kotlin-163C2A?style=for-the-badge&logo=kotlin&logoColor=3DDC84)
+![Python](https://img.shields.io/badge/Python-163C2A?style=for-the-badge&logo=python&logoColor=3DDC84)
 
-## Achievements and Coding Activity
+**Android Development**
 
-- Solved **250+** Data Structures and Algorithms problems using Python on [LeetCode](https://leetcode.com/u/hitesh_b1501/).
-- Achieved a **220+ day GitHub contribution streak** milestone.
-- Participated in **GHR Hack 2.0** and **Adobe India Hackathon**.
+![Android SDK](https://img.shields.io/badge/Android%20SDK-163C2A?style=for-the-badge&logo=android&logoColor=3DDC84)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-163C2A?style=for-the-badge&logo=jetpackcompose&logoColor=3DDC84)
+![XML](https://img.shields.io/badge/XML-163C2A?style=for-the-badge&logoColor=3DDC84)
+![Material 3](https://img.shields.io/badge/Material%203-163C2A?style=for-the-badge&logo=materialdesign&logoColor=3DDC84)
+![Navigation Compose](https://img.shields.io/badge/Navigation%20Compose-163C2A?style=for-the-badge&logo=jetpackcompose&logoColor=3DDC84)
 
-## GitHub Statistics
+**Architecture & Asynchronous Programming**
 
-See my [GitHub contribution activity](https://github.com/Hitesh-1501) for live activity and repository history.
+![MVVM](https://img.shields.io/badge/MVVM-163C2A?style=for-the-badge&logoColor=3DDC84)
+![Repository Pattern](https://img.shields.io/badge/Repository%20Pattern-163C2A?style=for-the-badge&logoColor=3DDC84)
+![Coroutines](https://img.shields.io/badge/Coroutines-163C2A?style=for-the-badge&logo=kotlin&logoColor=3DDC84)
+![StateFlow](https://img.shields.io/badge/StateFlow-163C2A?style=for-the-badge&logo=kotlin&logoColor=3DDC84)
+![SharedFlow](https://img.shields.io/badge/SharedFlow-163C2A?style=for-the-badge&logo=kotlin&logoColor=3DDC84)
+
+**Local Data & Background Tasks**
+
+![Room](https://img.shields.io/badge/Room-163C2A?style=for-the-badge&logo=sqlite&logoColor=3DDC84)
+![DataStore](https://img.shields.io/badge/DataStore-163C2A?style=for-the-badge&logoColor=3DDC84)
+![WorkManager](https://img.shields.io/badge/WorkManager-163C2A?style=for-the-badge&logoColor=3DDC84)
+
+**Cloud & Networking**
+
+![Firebase](https://img.shields.io/badge/Firebase-163C2A?style=for-the-badge&logo=firebase&logoColor=3DDC84)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-163C2A?style=for-the-badge&logoColor=3DDC84)
+![Retrofit](https://img.shields.io/badge/Retrofit-163C2A?style=for-the-badge&logoColor=3DDC84)
+
+**Testing & Developer Tools**
+
+![JUnit](https://img.shields.io/badge/JUnit-163C2A?style=for-the-badge&logo=junit5&logoColor=3DDC84)
+![Pytest](https://img.shields.io/badge/Pytest-163C2A?style=for-the-badge&logo=pytest&logoColor=3DDC84)
+![Git](https://img.shields.io/badge/Git-163C2A?style=for-the-badge&logo=git&logoColor=3DDC84)
+![GitHub](https://img.shields.io/badge/GitHub-163C2A?style=for-the-badge&logo=github&logoColor=3DDC84)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-163C2A?style=for-the-badge&logo=githubactions&logoColor=3DDC84)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-163C2A?style=for-the-badge&logo=androidstudio&logoColor=3DDC84)
+![Figma](https://img.shields.io/badge/Figma-163C2A?style=for-the-badge&logo=figma&logoColor=3DDC84)
+
+## Achievements
 
 <div align="center">
+<img src="assets/achievements.svg" width="100%" alt="250 plus DSA problems solved on LeetCode using Python and a 220 plus day GitHub contribution streak milestone.">
+</div>
 
-Open to Android, Kotlin, Python, and Software Engineering internships.
+<table width="100%">
+  <tr><td><strong>Hackathon participation</strong><br>GHR Hack 2.0 · Adobe India Hackathon</td></tr>
+</table>
 
+## GitHub Activity
+
+<div align="center">
+<a href="https://github.com/Hitesh-1501"><img src="assets/github-activity.svg" width="100%" alt="Historical 220 plus day GitHub contribution streak milestone. Open GitHub for live contribution activity."></a>
+</div>
+
+<p align="center"><a href="https://github.com/Hitesh-1501">View live contributions on GitHub ↗</a></p>
+
+<div align="center">
+<img src="assets/profile-footer.svg" width="100%" alt="Let's build something meaningful. Learning continuously. Building consistently.">
 </div>

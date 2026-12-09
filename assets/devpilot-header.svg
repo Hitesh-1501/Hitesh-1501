@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="title desc">
+  <title id="title">DevPilot</title>
+  <desc id="desc">Final-year team project; Python backend developer</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#142C38"/><stop offset="1" stop-color="#1A3A43"/></linearGradient></defs>
+  <rect width="1200" height="150" rx="12" fill="url(#bg)"/>
+  <rect x="26" y="26" width="98" height="98" rx="18" fill="#163C2A"/>
+  <g fill="none" stroke="#3DDC84" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="51" y="51" width="49" height="46" rx="9"/>
+    <path d="M63 74h1M86 74h1M68 87h15M76 43v8"/>
+  </g>
+  <text x="150" y="72" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700">DevPilot</text>
+  <text x="150" y="108" fill="#3DDC84" font-family="Arial, Helvetica, sans-serif" font-size="21" letter-spacing="1">FINAL-YEAR TEAM PROJECT · PYTHON BACKEND</text>
+  <path d="M1060 0v150M1100 0v150M1140 0v150" stroke="#3DDC84" stroke-opacity=".08"/>
+</svg>

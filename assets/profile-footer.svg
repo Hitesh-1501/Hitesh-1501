@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" role="img" aria-labelledby="title desc">
+  <title id="title">Let's build something meaningful</title>
+  <desc id="desc">Learning continuously. Building consistently.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080F1E"/><stop offset="1" stop-color="#142C38"/></linearGradient></defs>
+  <rect width="1200" height="140" rx="12" fill="url(#bg)"/>
+  <path d="M0 34h150l35 35M1200 106h-150l-35-35" fill="none" stroke="#3DDC84" stroke-opacity=".25" stroke-width="2"/>
+  <path d="M564 22h72" stroke="#3DDC84" stroke-width="4" stroke-linecap="round"/>
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <text x="600" y="75" fill="#3DDC84" font-size="33" font-weight="700">Let's build something meaningful.</text>
+    <text x="600" y="110" fill="#F8FAFC" font-size="22">Learning continuously. Building consistently.</text>
+  </g>
+</svg>

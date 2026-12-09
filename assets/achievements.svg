@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-labelledby="title desc">
+  <title id="title">Coding milestones</title>
+  <desc id="desc">250 plus data structures and algorithms problems solved on LeetCode using Python, and a 220 plus day GitHub contribution streak milestone.</desc>
+  <rect x="1" y="1" width="582" height="208" rx="13" fill="#0F2029" stroke="#28634A" stroke-width="2"/>
+  <rect x="617" y="1" width="582" height="208" rx="13" fill="#0F2029" stroke="#28634A" stroke-width="2"/>
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <text x="292" y="100" fill="#3DDC84" font-size="64" font-weight="700">250+</text>
+    <text x="292" y="145" fill="#F8FAFC" font-size="27">DSA problems solved</text>
+    <text x="292" y="177" fill="#94A3B8" font-size="21">LeetCode · Python</text>
+    <text x="908" y="100" fill="#3DDC84" font-size="64" font-weight="700">220+</text>
+    <text x="908" y="145" fill="#F8FAFC" font-size="27">Day streak milestone</text>
+    <text x="908" y="177" fill="#94A3B8" font-size="21">GitHub contributions</text>
+  </g>
+</svg>
